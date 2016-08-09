@@ -27,8 +27,11 @@ Social Network + scrape useful info such as weather + api integration + friend s
 * Short Bio
 * Picture
 * Cover Photo
+
 ## Photo Albums
+
 ## Messages
+
 ## Status Updates
 
 # TO DO:
