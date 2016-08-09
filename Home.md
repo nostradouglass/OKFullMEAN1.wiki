@@ -5,12 +5,12 @@ Social Network + scrape useful info such as weather + api integration + friend s
 
 # REQUIREMENTS:
 **Views**
-Sign Up - K
-Log In - K
-Dashboard - B
-Settings - K
-Messaging - B
-Profile Page - B 
+* Sign Up - K
+* Log In - K
+* Dashboard - B
+* Settings - K
+* Messaging - B
+* Profile Page - B 
 **Site Pages**
 * FAQ - K
 * About - B
